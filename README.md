@@ -94,6 +94,31 @@ Stack specifics (pnpm, ADRs, review gates and so on) live in
 A repo can override them with `.claude/phased-plan.rules.md`. It never commits
 or pushes. It is Claude Code only, so it is not packaged for Claude.ai chat.
 
+## Install as a Claude Code plugin
+
+This repo is also a Claude Code plugin marketplace. Anyone can install every
+skill, or just one:
+
+```text
+/plugin marketplace add sdsrg22/agent-skills
+/plugin install agent-skills@agent-skills-marketplace      # every skill
+/plugin install phased-plan@agent-skills-marketplace       # one skill
+```
+
+With Claude Code 2.1.275 or later you can add and install in one step, for
+example `/plugin install phased-plan --marketplace sdsrg22/agent-skills`.
+Plugin skills are namespaced, so a skill installed this way runs as
+`/<plugin>:<skill>`, for example `/phased-plan:phased-plan`. The plugin has no
+fixed `version`, so every commit on the default branch counts as an update. Get
+it with `/plugin update`.
+
+### Adding a skill
+
+Create `skills/<name>/SKILL.md`, then run `bun run marketplace` to add it to
+`.claude-plugin/marketplace.json`. CI fails if that file is out of date. Commit
+both and push; the new skill is then installable on its own and is part of the
+`agent-skills` plugin.
+
 ## What is a skill?
 
 A skill is a directory that packages instructions (and optionally scripts and

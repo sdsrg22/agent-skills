@@ -1,0 +1,61 @@
+{
+  "name": "agent-skills-marketplace",
+  "owner": {
+    "name": "riju.sds"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Every skill in this repo's skills/ folder. Adding a skill folder adds it to the plugin."
+    },
+    {
+      "name": "compact-resume",
+      "source": "./",
+      "description": "Prepares a safe context compaction and resume for long multi-chunk work in any project.",
+      "skills": [
+        "./skills/compact-resume"
+      ]
+    },
+    {
+      "name": "git-pr-write",
+      "source": "./",
+      "description": "Write a pull request title and description from a range of commits.",
+      "skills": [
+        "./skills/git-pr-write"
+      ]
+    },
+    {
+      "name": "git-stage-analyze",
+      "source": "./",
+      "description": "Analyze the files in the git staging area and produce a ready-to-use commit message in Conventional Commits format, honoring any commitlint or commit-hook rules in the project.",
+      "skills": [
+        "./skills/git-stage-analyze"
+      ]
+    },
+    {
+      "name": "git-wt-analyze",
+      "source": "./",
+      "description": "Analyze all changes in the git working tree (staged, unstaged, and untracked files) and produce a ready-to-use Conventional Commits message, suggesting how to split unrelated changes into separate ...",
+      "skills": [
+        "./skills/git-wt-analyze"
+      ]
+    },
+    {
+      "name": "jira-client-update",
+      "source": "./",
+      "description": "Rewrite a rough engineer-written Jira comment into a clear, professional, client-ready update that keeps the real status of the work and never invents facts.",
+      "skills": [
+        "./skills/jira-client-update"
+      ]
+    },
+    {
+      "name": "phased-plan",
+      "source": "./",
+      "description": "Plans a piece of work in approved phases, with a per-phase protocol (progress file, filtered checks, commit message, context check, stop and wait).",
+      "skills": [
+        "./skills/phased-plan"
+      ]
+    }
+  ]
+}

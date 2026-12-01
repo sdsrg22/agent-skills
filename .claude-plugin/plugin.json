@@ -1,0 +1,5 @@
+{
+  "name": "agent-skills",
+  "description": "Personal Claude Code skills: git commit and PR helpers, Jira client updates, safe compaction, and phased planning.",
+  "author": { "name": "riju.sds" }
+}
