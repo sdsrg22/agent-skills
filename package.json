@@ -5,6 +5,7 @@
   "description": "Personal, reusable Claude skills",
   "scripts": {
     "build": "bun scripts/build-skills.ts",
+    "marketplace": "bun scripts/sync-marketplace.ts",
     "clean": "bun scripts/build-skills.ts --clean"
   },
   "devDependencies": {
